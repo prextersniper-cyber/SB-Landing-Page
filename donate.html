@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate | Second Blossom Foundation</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&family=Playfair+Display:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/scrollreveal"></script>
+</head>
+<body class="donate-page">
+
+    <nav id="navbar" class="scrolled">
+        <a href="index.html" class="logo">Second<span>Blossom</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">Our Mission</a></li>
+            <li><a href="projects.html">Villages</a></li>
+            <li><a href="donate.html" class="nav-btn active">Donate Now</a></li>
+        </ul>
+        <div class="menu-toggle" id="mobile-menu">
+            <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </div>
+    </nav>
+
+    <!-- DONATE HERO -->
+    <section class="donate-hero">
+        <div class="dh-bg" style="background-image: url('https://images.unsplash.com/photo-1559027615-cd4628902d4a?q=80&w=2073');"></div>
+        <div class="dh-overlay"></div>
+        <div class="dh-content">
+            <span class="section-tag light">Make a Difference</span>
+            <h1>Plant a Seed<br><em>of Hope.</em></h1>
+            <p>100% of your donation goes toward construction and training materials. No overhead. Pure impact.</p>
+        </div>
+    </section>
+
+    <!-- DONATION LAYOUT -->
+    <section class="donation-layout">
+        <!-- LEFT: Impact Guide -->
+        <div class="donation-impact reveal">
+            <h2>Your Gift in Action</h2>
+            <p>Every dollar you give is tracked and directed with transparency to the women who need it most.</p>
+
+            <div class="impact-tiers">
+                <div class="impact-tier">
+                    <div class="tier-amount">$5</div>
+                    <div class="tier-desc">Provides one week of educational materials for a program participant.</div>
+                </div>
+                <div class="impact-tier">
+                    <div class="tier-amount">$10</div>
+                    <div class="tier-desc">Covers one month of utilities support for a tiny home resident.</div>
+                </div>
+                <div class="impact-tier">
+                    <div class="tier-amount">$20</div>
+                    <div class="tier-desc">Funds one vocational training session in our Path Forward program.</div>
+                </div>
+                <div class="impact-tier featured">
+                    <div class="tier-badge">Most Popular</div>
+                    <div class="tier-amount">$50</div>
+                    <div class="tier-desc">Purchases furniture essentials for one newly completed tiny home.</div>
+                </div>
+                <div class="impact-tier">
+                    <div class="tier-amount">$100</div>
+                    <div class="tier-desc">Sponsors one month of full residential support for a woman in crisis.</div>
+                </div>
+                <div class="impact-tier gold">
+                    <div class="tier-amount">$500<span>+</span></div>
+                    <div class="tier-desc">Contributes directly to tiny home construction — your name on a home plaque.</div>
+                </div>
+            </div>
+
+            <div class="trust-badges">
+                <div class="trust-item">✓ 501(c)(3) Registered</div>
+                <div class="trust-item">✓ Tax-Deductible Gift</div>
+                <div class="trust-item">✓ 100% Direct Impact</div>
+                <div class="trust-item">✓ Secure Checkout</div>
+            </div>
+        </div>
+
+        <!-- RIGHT: Donation Form -->
+        <div class="donation-form-panel reveal">
+            <div class="form-header">
+                <h3>Choose Your Gift</h3>
+                <p>One-time or recurring — every bloom begins with a seed.</p>
+            </div>
+
+            <div class="frequency-toggle">
+                <button class="freq-btn active" data-freq="once">Give Once</button>
+                <button class="freq-btn" data-freq="monthly">Give Monthly</button>
+            </div>
+
+            <div class="amount-selector">
+                <button class="amt-btn" data-amount="5">$5</button>
+                <button class="amt-btn" data-amount="10">$10</button>
+                <button class="amt-btn" data-amount="20">$20</button>
+                <button class="amt-btn active" data-amount="50">$50</button>
+                <button class="amt-btn" data-amount="100">$100</button>
+                <button class="amt-btn" data-amount="500">$500+</button>
+            </div>
+
+            <div class="custom-amount">
+                <label>Or enter a custom amount</label>
+                <div class="custom-input-wrap">
+                    <span>$</span>
+                    <input type="number" id="custom-amount" placeholder="Enter amount" min="1">
+                </div>
+            </div>
+
+            <div class="selected-impact" id="impact-display">
+                <p>🌸 <strong>$50</strong> — Purchases furniture essentials for one newly completed tiny home.</p>
+            </div>
+
+            <div class="donor-fields">
+                <div class="field-group">
+                    <input type="text" placeholder="Full Name" class="form-input">
+                </div>
+                <div class="field-group">
+                    <input type="email" placeholder="Email Address" class="form-input">
+                </div>
+            </div>
+
+            <button class="donate-submit-btn" id="donate-btn">
+                Donate $50 Securely via Paypal Below  ↓
+            </button>
+
+            <div class="payment-logos">
+                <b>Direct Paypal Donations to secondblossomCA@outlook.com</b>
+                <p>Accepting Anonymous Donations Through Crypto </p>
+                <p>BTC=> bc1q78805wcztjg403we5umx4p4tvkgfmz0080433x</p>
+                <p>ETH=> 0x0cA16A36B3032E1193BeAB3AdDB347847abC8f9e</p>
+                <p>SOL=> EEkmVpwqxxBCBsR7GGd1UX5UXXYJqjfymrbVmsvAoaRL</p>
+                <div class="payment-icons">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" width="70" alt="PayPal">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/b/ba/Stripe_Logo%2C_revised_2016.svg" width="55" alt="Stripe">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SPECIAL GIFT -->
+    <section class="special-gift-section">
+        <div class="sg-inner">
+            <div class="sg-content">
+                <span class="section-tag">Legacy Giving</span>
+                <h2>Build a Home.<br>Leave a Legacy.</h2>
+                <p>A gift of $500 or more qualifies you as a Village Builder — with your name permanently inscribed on a home plaque in one of our communities. Your generosity becomes a living part of a woman's new beginning.</p>
+                <a href="mailto:info@secondblossom.org?subject=Village Builder Inquiry" class="btn-gold">Become a Village Builder &rarr;</a>
+            </div>
+            <div class="sg-image" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1000');"></div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <a href="index.html" class="logo">Second<span>Blossom</span></a>
+                <p>Empowering abandoned, abused, and displaced women to reclaim their dignity and independence.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Navigate</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">Our Mission</a></li>
+                    <li><a href="projects.html">Villages</a></li>
+                    <li><a href="donate.html">Donate</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p>secondblossom@outlook.com</p>
+                <p>1-800-BLOSSOM</p>
+                <p>Austin, Texas</p>
+                <p>Andover, Ohio</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Second Blossom Foundation. Registered 501(c)(3) Charity.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
